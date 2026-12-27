@@ -14,6 +14,7 @@ I've been building Windows utilities since 2002. Most started as tools I needed 
 | --- | --- |
 | [NZRENAME](https://github.com/NZTools-Dev/NZRENAME) | Rename files in batches using patterns, dates and metadata. |
 | [NZView](https://github.com/NZTools-Dev/NZView) | Browse photos and read comics directly from ZIP and CBZ files. |
+| [NZARK](https://github.com/NZTools-Dev/NZARK) | Ultra-lightweight 536 KB native Win64 archiver (libdeflate SIMD, AES-256, 7z, 35+ formats, Win11 menu & floating Pack Box) |
 | [NZHTTP-mini](https://github.com/NZTools-Dev/NZHTTP-mini) | Share files over HTTP using a link or QR code. |
 | [NZFTP-mini](https://github.com/NZTools-Dev/NZFTP-mini) | Run a portable FTP server with UTF-8 support. |
 | [NZDLNA-mini](https://github.com/NZTools-Dev/NZDLNA-mini) | Stream media from a PC to a DLNA-compatible TV. |
